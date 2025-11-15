@@ -47,6 +47,8 @@
 
 ## 📫 Contact  
 📧 Email: *sithumimanodari3@gmail.com*  
+📧 University Email: *en113745@foe.sjp.ac.lk*
+<br>
 🔗 LinkedIn: [Sithumi Hettiarachchi](https://www.linkedin.com/in/sithumi-hettiarachchi-20a136363/)  
 
 ---
